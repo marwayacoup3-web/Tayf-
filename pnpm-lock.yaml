@@ -43,8 +43,8 @@ importers:
         specifier: ^2.14.387
         version: 2.14.387(@jitsu/protocols@1.10.0)(@types/dlv@1.1.5)(webpack@5.103.0)
       '@salla.sa/twilight-tailwind-theme':
-        specifier: ^2.14.387
-        version: 2.14.387
+        specifier: ^2.14.388
+        version: 2.14.388
       '@tailwindcss/forms':
         specifier: ^0.5.11
         version: 0.5.11(tailwindcss@3.4.19(yaml@2.7.0))
@@ -1005,6 +1005,9 @@ packages:
   '@salla.sa/twilight-tailwind-theme@2.14.387':
     resolution: {integrity: sha512-Am+Dn/UKuX8b4qlLiNp0Smqzd5BkOFqxzOZm/PmTweh28Nl7T43W6QgSHqvwMFl5+uujzlUQRF+X0ymW1e2P9g==}
 
+  '@salla.sa/twilight-tailwind-theme@2.14.388':
+    resolution: {integrity: sha512-vtCPd5TCBw0PRGqktc/0SDpzluYQXNo+/Ji3NhUG9YX3zMief9ONfv6iyn2azbqC6Pz0qS1IxXMwIH+yPNHygQ==}
+
   '@salla.sa/twilight@2.14.387':
     resolution: {integrity: sha512-84gPWqJZl/+GXynZ7tOxYldpNe+Vf0LSw2Nj/YUG/lWg+8Q4Q5EDfpLO6+f95QTlA34YUAJ/zYvbPtksKVoPbw==}
     peerDependencies:
@@ -1821,6 +1824,7 @@ packages:
   glob@11.0.3:
     resolution: {integrity: sha512-2Nim7dha1KVkaiF4q6Dj+ngPPMdfvLJEOpZk/jKiUAkqKebpGAWQXAq9z1xu9HKu5lWfqw/FASuccEjyznjPaA==}
     engines: {node: 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     hasBin: true
 
   google-maps@4.3.3:
@@ -4111,6 +4115,8 @@ snapshots:
       - webpack
 
   '@salla.sa/twilight-tailwind-theme@2.14.387': {}
+
+  '@salla.sa/twilight-tailwind-theme@2.14.388': {}
 
   '@salla.sa/twilight@2.14.387(@jitsu/protocols@1.10.0)(@types/dlv@1.1.5)(webpack@5.103.0)':
     dependencies:
